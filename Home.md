@@ -29,3 +29,22 @@ List of errors:
 * 2 X Empty heading
 * 8 X Empty button
 * 30 X Very low contrast
+
+
+## VoiceOver
+
+<img width="1415" alt="Képernyőfotó 2024-01-28 - 23 25 08" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/e504b475-1c71-4227-b323-48c94d065b4e">
+
+Aria-label is missing from the language selector button.
+
+<img width="1437" alt="Képernyőfotó 2024-01-28 - 23 29 35" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/501de346-1a01-49cb-8a65-d2c79c6c7e78">
+
+Hard to control with buttons.
+
+<img width="228" alt="Képernyőfotó 2024-01-28 - 23 29 52" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/8532d8e5-6511-40cf-92d6-9dafb9c146bd">
+
+No need for a selector, if we only have one item in it.
+
+<img width="1434" alt="Képernyőfotó 2024-01-28 - 23 33 13" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/a32b7e92-20ec-4add-8ffe-922f9bb0aee1">
+
+'Sign in' is not a button and it can't be selected by tab.
