@@ -48,3 +48,7 @@ No need for a selector, if we only have one item in it.
 <img width="1434" alt="Képernyőfotó 2024-01-28 - 23 33 13" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/a32b7e92-20ec-4add-8ffe-922f9bb0aee1">
 
 'Sign in' is not a button and it can't be selected by tab.
+
+<img width="1439" alt="Képernyőfotó 2024-01-29 - 23 08 48" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/9d5a7f53-f0f6-42e3-851a-61d20815e510">
+
+Navigation landmark (nav element) is missing.
