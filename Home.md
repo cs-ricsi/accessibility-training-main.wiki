@@ -52,3 +52,10 @@ No need for a selector, if we only have one item in it.
 <img width="1439" alt="Képernyőfotó 2024-01-29 - 23 08 48" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/9d5a7f53-f0f6-42e3-851a-61d20815e510">
 
 Navigation landmark (nav element) is missing.
+
+## Success Criterion:
+
+* All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints.
+* All that is presented to the user has a that serves the equivalent purpose, except for the situations listed below.
+* The visual presentation of and has a of at least 4.5:1
+* Information, structure, and relationships conveyed through presentation can be programmatically determined or are available in text.
