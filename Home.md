@@ -53,6 +53,10 @@ No need for a selector, if we only have one item in it.
 
 Navigation landmark (nav element) is missing.
 
+<img width="1084" alt="Képernyőfotó 2024-01-30 - 17 13 07" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/ed09f411-5e2e-486f-8550-7ca38f1a0d4f">
+
+Have more then one H1 title element.
+
 ## Success Criterion:
 
 * All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints.
