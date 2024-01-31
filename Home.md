@@ -57,6 +57,10 @@ Navigation landmark (nav element) is missing.
 
 Have more then one H1 title element.
 
+<img width="1440" alt="Képernyőfotó 2024-01-31 - 9 59 07" src="https://github.com/cs-ricsi/accessibility-training-main/assets/52107120/961520c3-bf08-4573-ba95-3ac1b21cbcff">
+
+Interactions being limited here. The selectable elements should be inputs.
+
 ## Success Criterion:
 
 * All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes, except where the underlying function requires input that depends on the path of the user's movement and not just the endpoints.
